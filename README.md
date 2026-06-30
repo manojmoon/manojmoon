@@ -1,6 +1,5 @@
 # Hi 👋 About Me:
-# I am manoj
- MCA Graduate from MIT Mysore
+I am done with my MCA and now working on some minor projects.
 
 ## 🌐 Socials:
 [![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/manojmoon)
